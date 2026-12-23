@@ -1,5 +1,3 @@
-# Hola, soy Roberto 👋
-
 **Desarrollador Full Stack · Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)**
 
 Un año de experiencia profesional en desarrollo web, trabajando tanto en frontend como en backend. Construyo webs, apps y APIs con TypeScript, React, Astro y Firebase, y ahora **busco mi próxima oportunidad laboral**.
